@@ -1,0 +1,11 @@
+input  -  price per ticket = 500   number of guests = 50
+rule  -  Total ticket sold = price per ticket x number of guests
+output -  25000
+
+input  -  price per ticket = 1000   number of guests = 30
+rule  -  Total ticket sold = price per ticket x number of guests
+output -  30000
+
+input  -  price per ticket = 200   number of guests = 10
+rule  -  Total ticket sold = price per ticket x number of guests
+output -  2000
