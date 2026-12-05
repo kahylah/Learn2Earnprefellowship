@@ -1,0 +1,5 @@
+READ study-minute and target
+IF study-minute is greater than target, DISPLAY "Target met"
+OTHERWISE DISPLAY "Keep studying"
+TEST: study-minute = 30, target = 50  "Keep studying"
+study-minute = 80, target = 40  "Target met"
