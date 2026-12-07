@@ -1,0 +1,6 @@
+Making a calculator
+Receive first number  input(first number)
+Receive operation  input (operator +, -, *, /)
+Receive second number  input(second number)
+Perform calculation  input(first number, operator, second number)
+Display result   
