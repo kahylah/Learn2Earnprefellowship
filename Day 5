@@ -1,0 +1,19 @@
+# Reusable Record Design
+
+**Record fields:**
+- learner_id
+- topic
+- date
+- duration
+
+**Example Record 1**
+- learner_id: 001
+- topic: Mathematics
+- date: 10/12/2026
+- duration: 60 minutes
+
+**Example Record 2**
+- learner_id: 002
+- topic: English
+- date: 10/12/2026
+- duration: 45 minutes
