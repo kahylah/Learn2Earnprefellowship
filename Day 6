@@ -1,0 +1,29 @@
+ Start with a total of 0.
+ Receive study minutes for three days.
+Check each value and ignore negative numbers.
+Add valid numbers to the total and ignore text or invalid inputs.
+Display the final total.
+
+## 2. Three Predictions
+
+**Prediction 1 – Normal Input**
+
+Input: [25, 10, 15]
+
+Expected result: 50 minutes.
+
+**Prediction 2 – Empty Input**
+
+Input: []
+
+Expected result: 0 minutes.
+
+**Prediction 3 – Invalid Input**
+
+Input: [20, "hello", 10]
+
+Expected result: 30 minutes.
+
+## 3. Short Explanation of My Design
+
+I designed the algorithm to calculate total study minutes from three days. It starts at zero, adds valid non-negative numbers and ignores negative or invalid values. This makes the algorithm simple and reusable.
